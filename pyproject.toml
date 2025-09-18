@@ -1,0 +1,17 @@
+[project]
+name = "moldyn"
+version = "0.1.0"
+description = "A simple molecular dynamics code to demonstrate unit static analysis."
+authors = [
+    { name = "Christopher Cave-Ayland", email = "c.cave-ayland@imperial.ac.uk" }
+]
+readme = "README.md"
+license = { file = "LICENSE.md" }
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["moldyn"]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"

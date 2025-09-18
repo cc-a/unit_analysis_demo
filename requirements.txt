@@ -1,0 +1,2 @@
+numpy==2.3.2
+git+https://github.com/cc-a/unit_static_analyser.git@0.0.1.dev0
