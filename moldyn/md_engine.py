@@ -43,13 +43,14 @@ class HarmonicOscillatorMD:
         # Calculate forces at current positions
         forces = self.compute_forces(self.positions)
         # Update positions
+        scale: scalar[float] = 0.5
         self.positions += (
-            self.velocities * self.dt + 0.5 * forces / self.mass * self.dt**2
+            self.velocities * self.dt + scale * forces / self.mass * self.dt**2
         )
         # Calculate new forces
         new_forces = self.compute_forces(self.positions)
         # Update velocities
-        self.velocities += 0.5 * (forces + new_forces) / self.mass * self.dt
+        self.velocities += scale * (forces + new_forces) / self.mass * self.dt
 
     def kinetic_energy(self) -> joules[float]:
         # KE = 0.5 * m * v^2 for each particle
